@@ -1,0 +1,2 @@
+# About
+AbitEditor is windows console program for editing ASCII/unicode files. It can be use for map editing, ascii art etc. It support wide chars (unicode) and coloring that windows prompt has to offer. 
