@@ -1,7 +1,7 @@
 # About
 AbitEditor is windows console program for editing ASCII/unicode files. It can be use for map editing, ascii art etc. It support wide chars (unicode) and coloring that windows prompt has to offer. 
 
-## Crating new fine
+## Creating new file
 To crate ne file you need to use command line located at the botom of application. Command use to make new file is :
 new-file [name_off_file].bitA [szieX] [sizeY]
 
